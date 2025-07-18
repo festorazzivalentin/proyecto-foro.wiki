@@ -1,3 +1,3 @@
 Welcome to the proyecto-foro wiki!
 
-- [Test page](/Test)
+- [Test page](https://github.com/festorazzivalentin/proyecto-foro/wiki/Test)

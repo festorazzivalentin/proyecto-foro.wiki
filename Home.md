@@ -1,3 +1,4 @@
-Welcome to the proyecto-foro wiki!
 
-- [Test page](https://github.com/festorazzivalentin/proyecto-foro/wiki/Test)
+# Recursos
+
+- [Markdown - Guía de sintaxis](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)

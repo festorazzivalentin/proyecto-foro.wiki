@@ -8,7 +8,7 @@
 ##### Título 5
 ###### Título 6
 ``` 
-Salidas:
+**Salidas**
 
 # Título 1
 ## Título 2

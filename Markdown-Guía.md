@@ -24,7 +24,8 @@
 ```md
 **Texto en negrita**
 *Texto en cursiva*
-==Texto remarcado==
+- Bullet List
+
+
 ```
 
-==Texto remarcado==

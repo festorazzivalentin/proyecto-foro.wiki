@@ -1,3 +1,5 @@
+> [!note]
+> Documentación del proyecto
 
 # Relacionado
 

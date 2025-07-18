@@ -1,5 +1,7 @@
 # Títulos sintaxis
 
+---
+
 ```md
 # Título 1
 ## Título 2
@@ -8,7 +10,7 @@
 ##### Título 5
 ###### Título 6
 ``` 
-**Salidas**
+**Salidas**:
 
 # Título 1
 ## Título 2
@@ -16,3 +18,5 @@
 #### Título 4
 ##### Título 5
 ###### Título 6
+
+---

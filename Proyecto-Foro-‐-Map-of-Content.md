@@ -4,6 +4,7 @@
 # Relacionado
 
 - [[Daily Scrum]]
+- [[Arquitectura Git/GitHub]]
 
 # Recursos
 
